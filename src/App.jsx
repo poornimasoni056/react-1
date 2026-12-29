@@ -10,6 +10,7 @@ function App() {
   return (
     <>
     <h1> Love you mota</h1>
+    <h2> mera mota</h2>
     </>
   )
 }
